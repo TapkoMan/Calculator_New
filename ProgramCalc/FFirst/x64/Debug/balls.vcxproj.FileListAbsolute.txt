@@ -1,0 +1,3 @@
+C:\Users\ADMIN\Desktop\ProgramCalc\FFirst\x64\Debug\balls.vcxproj.AssemblyReference.cache
+C:\Users\ADMIN\Desktop\ProgramCalc\FFirst\x64\Debug\balls.FFirst.resources
+C:\Users\ADMIN\Desktop\ProgramCalc\FFirst\x64\Debug\balls.vcxproj.GenerateResource.cache

@@ -1,0 +1,3 @@
+C:\Users\Roman\source\repos\balls\balls\x64\Debug\balls.vcxproj.AssemblyReference.cache
+C:\Users\Roman\source\repos\balls\balls\x64\Debug\balls.vcxproj.GenerateResource.cache
+C:\Users\Roman\source\repos\balls\balls\x64\Debug\balls.FFirst.resources
